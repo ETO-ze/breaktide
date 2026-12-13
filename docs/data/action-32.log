@@ -1,0 +1,44 @@
+﻿INSTRUMENTATION_STATUS: picture=action-32-loading
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: launchMs=2985
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: checked=Touch HUD enabled
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:59","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":100,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","skill":false,"stats":"54 FPS · WEBGL · 907×419","stick":true,"zoom":false,"tag":"action-0"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: picture=action-32-view-0
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:58","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":100,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","skill":false,"stats":"48 FPS · WEBGL · 907×419","stick":true,"zoom":false,"tag":"action-1"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:57","device":"主装置 · 回响","direction":0,"down":false,"energy":17,"fire":true,"hp":99,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","skill":false,"stats":"32 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"action-2"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: picture=action-32-view-2
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:55","device":"主装置 · 回响","direction":0,"down":false,"energy":10,"fire":true,"hp":81,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","skill":false,"stats":"28 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"action-3"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:54","device":"主装置 · 回响","direction":0,"down":false,"energy":4,"fire":true,"hp":95,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","skill":false,"stats":"27 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"action-4"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: picture=action-32-view-4
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:53","device":"主装置 · 回响","direction":0,"down":false,"energy":1.2,"fire":true,"hp":95,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","skill":false,"stats":"34 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"action-5"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:52","device":"主装置 · 回响","direction":0,"down":false,"energy":0,"fire":false,"hp":95,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","skill":false,"stats":"46 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"action-6"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:51","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":95,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","skill":false,"stats":"47 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"action-7"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:50","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":95,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","skill":false,"stats":"53 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"action-8"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: picture=action-32-view-8
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:49","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":95,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","skill":false,"stats":"48 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"action-9"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:48","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":95,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","skill":false,"stats":"54 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"action-10"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:47","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":95,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","skill":false,"stats":"49 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"action-11"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: picture=action-32-view-11
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: checked=Twelve live frame samples
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_RESULT: summary=action PASS 2
+INSTRUMENTATION_CODE: -1

@@ -1,0 +1,352 @@
+﻿INSTRUMENTATION_STATUS: picture=match-32-loading
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: launchMs=3439
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: checked=Touch HUD enabled
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: picture=match-32-kit
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: checked=Current role retained on confirmation
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:59","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":100,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"","stick":false,"zoom":false,"tag":"tick-0"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: picture=match-32-phase-1
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:58","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":100,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"34 FPS · WEBGL · 907×419","stick":true,"zoom":false,"tag":"tick-1"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:57","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":100,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"38 FPS · WEBGL · 907×419","stick":true,"zoom":false,"tag":"tick-2"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:56","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":100,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"47 FPS · WEBGL · 907×419","stick":true,"zoom":false,"tag":"tick-3"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:55","device":"主装置 · 回响","direction":0,"down":true,"energy":18,"fire":true,"hp":0,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"30 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-4"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:54","device":"主装置 · 回响","direction":0,"down":true,"energy":18,"fire":false,"hp":0,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"20 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-5"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:53","device":"主装置 · 回响","direction":0,"down":false,"energy":18,"fire":false,"hp":55,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"32 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-6"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:52","device":"主装置 · 回响","direction":0,"down":false,"energy":18,"fire":false,"hp":55,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"41 FPS · WEBGL · 907×419","stick":true,"zoom":false,"tag":"tick-7"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:51","device":"主装置 · 回响","direction":0,"down":false,"energy":18,"fire":false,"hp":37,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"36 FPS · WEBGL · 907×419","stick":true,"zoom":false,"tag":"tick-8"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:39","device":"主装置 · 回响","direction":0,"down":false,"energy":18,"fire":false,"hp":37,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"40 FPS · WEBGL · 907×419","stick":true,"zoom":false,"tag":"tick-9"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: picture=match-32-phase-10
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:38","device":"主装置 · 回响","direction":0,"down":false,"energy":11,"fire":true,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"36 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-10"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:37","device":"主装置 · 回响","direction":0,"down":false,"energy":5,"fire":true,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"43 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-11"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:36","device":"主装置 · 回响","direction":0,"down":false,"energy":1.3,"fire":true,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"43 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-12"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:35","device":"主装置 · 回响","direction":0,"down":false,"energy":0.3,"fire":true,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"43 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-13"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:34","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"47 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-14"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:33","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"48 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-15"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:32","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"44 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-16"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:31","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"40 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-17"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:30","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"39 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-18"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:29","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"42 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-19"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:28","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"40 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-20"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:27","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"41 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-21"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:26","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"38 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-22"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:24","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"42 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-23"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:23","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"35 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-24"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:22","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"21 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-25"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:21","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"29 FPS · WEBGL · 780×360","stick":false,"zoom":false,"tag":"tick-26"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:20","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"23 FPS · WEBGL · 780×360","stick":false,"zoom":false,"tag":"tick-27"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:19","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"28 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-28"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:18","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"31 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-29"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:17","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"37 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-30"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:16","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"36 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-31"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:15","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"21 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-32"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:14","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"20 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-33"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:12","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"35 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-34"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:11","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"37 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-35"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:10","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"31 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-36"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:09","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"33 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-37"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:08","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":19,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"41 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-38"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:07","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"40 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-39"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:06","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"43 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-40"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:05","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"46 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-41"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:04","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"43 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-42"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:03","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"47 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-43"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:02","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"44 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-44"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:01","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"46 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-45"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:00","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"46 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-46"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:59","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"49 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-47"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:57","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"44 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-48"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:56","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"45 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-49"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:55","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"35 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-50"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:54","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"44 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-51"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:53","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"39 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-52"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:52","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"42 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-53"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:51","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 B · 中继广场","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"44 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-54"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:40","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"47 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-55"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: picture=match-32-phase-56
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:39","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"45 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-56"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:38","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"42 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-57"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:37","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"43 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-58"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:36","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"45 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-59"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:35","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"45 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-60"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:34","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"46 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-61"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:33","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"41 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-62"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:32","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"43 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-63"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:31","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"45 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-64"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:30","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"45 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-65"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:28","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"44 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-66"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:27","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"42 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-67"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:26","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"44 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-68"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:25","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"43 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-69"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:24","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"43 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-70"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:23","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"37 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-71"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:22","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"38 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-72"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:21","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"38 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-73"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:20","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"41 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-74"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:19","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"41 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-75"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:18","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"38 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-76"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:17","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"43 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-77"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:16","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"38 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-78"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:15","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"33 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-79"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:14","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"41 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-80"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:13","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"44 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-81"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:12","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"48 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-82"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:10","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"47 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-83"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:09","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"49 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-84"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:08","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"44 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-85"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:07","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"49 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-86"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:06","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"47 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-87"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:05","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"48 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-88"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:04","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"48 FPS · WEBGL · 671×310","stick":false,"zoom":false,"tag":"tick-89"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:03","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"48 FPS · WEBGL · 780×360","stick":false,"zoom":false,"tag":"tick-90"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:02","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"51 FPS · WEBGL · 780×360","stick":false,"zoom":false,"tag":"tick-91"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:01","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"46 FPS · WEBGL · 780×360","stick":false,"zoom":false,"tag":"tick-92"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:00","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"43 FPS · WEBGL · 780×360","stick":false,"zoom":false,"tag":"tick-93"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:59","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"45 FPS · WEBGL · 780×360","stick":false,"zoom":false,"tag":"tick-94"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:58","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"43 FPS · WEBGL · 780×360","stick":false,"zoom":false,"tag":"tick-95"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:57","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"49 FPS · WEBGL · 780×360","stick":false,"zoom":false,"tag":"tick-96"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:56","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"49 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-97"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:55","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"48 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-98"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:54","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"49 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-99"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:52","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"46 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-100"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:51","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"48 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-101"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:50","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"45 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-102"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:49","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"43 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-103"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:48","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"47 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-104"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:47","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"46 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-105"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:46","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"48 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-106"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:45","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"44 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-107"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:44","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"49 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-108"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:43","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"47 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-109"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:42","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"47 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-110"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:41","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"41 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-111"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:40","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"49 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-112"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:39","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"45 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-113"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:38","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"45 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-114"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:37","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"45 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-115"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:36","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"53 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-116"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:34","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"48 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-117"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:33","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"43 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-118"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:32","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"51 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-119"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:31","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"46 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-120"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:30","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"42 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-121"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:29","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"47 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-122"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:28","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"43 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-123"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:27","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"51 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-124"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:26","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"46 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-125"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:25","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"48 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-126"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:24","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"51 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-127"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:23","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"45 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-128"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:22","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"46 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-129"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:21","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"47 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-130"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:20","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"46 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-131"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:19","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"47 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-132"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:18","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"39 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-133"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:17","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"45 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-134"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:15","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"46 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-135"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:14","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"49 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-136"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:13","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"45 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-137"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:12","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"45 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-138"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:11","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"44 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-139"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:10","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"24 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-140"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:09","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"36 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-141"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:08","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"49 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-142"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:07","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"41 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-143"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:06","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"44 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-144"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:05","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"42 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-145"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:04","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"44 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-146"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:03","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"31 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-147"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:01","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"34 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-148"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:00","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"24 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-149"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"01:59","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"30 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-150"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"01:58","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"34 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-151"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"01:57","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"29 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-152"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"01:56","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"30 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-153"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"01:55","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"33 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-154"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"01:54","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"36 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-155"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"01:53","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"42 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-156"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"01:52","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"41 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-157"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"01:51","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"34 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-158"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"01:50","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":51,"objective":"推进 C · 北部电站","pause":false,"phase":"ABC","report":false,"role":"潜锋","skill":false,"stats":"40 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"tick-159"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: checked=Reached the natural result screen
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: result="分区攻防　/　进攻方　/　32v32　标准 AI\n行动失利\n\n已突破 2 / 3 段　·　攻方剩余增援 0\n\n压制 / 倒地\n0 / 1\n助攻 / 救援 / 占领\n0 / 0 / 0\n贡献分\n15\n信用点\n+515\n02:52\n队内第 32 名\n奖励已入账\n返回大厅\n战绩\n再次行动"
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: checked=Full match credited
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: picture=match-32-result
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: checked=Lobby operator restored
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: changed=false
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: picture=match-32-home
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_RESULT: summary=match PASS 5
+INSTRUMENTATION_CODE: -1

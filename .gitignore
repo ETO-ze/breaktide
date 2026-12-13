@@ -20,4 +20,6 @@ releases/
 local.properties
 android/.gradle/
 *.log
+# Offline instrumentation fixtures read by tools/report.mjs
+!docs/data/*.log
 *.tmp

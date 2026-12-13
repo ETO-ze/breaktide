@@ -1,0 +1,46 @@
+﻿INSTRUMENTATION_STATUS: picture=touch-8-loading
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: launchMs=2288
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: checked=Touch HUD enabled
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"03:00","device":"主装置 · 回响","direction":0,"down":false,"energy":24,"fire":false,"hp":100,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","skill":false,"stats":"","stick":false,"zoom":false,"tag":"initial"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:59","device":"主装置 · 回响","direction":351,"down":false,"energy":20,"fire":true,"hp":100,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","skill":false,"stats":"50 FPS · WEBGL · 907×419","stick":true,"zoom":true,"tag":"three"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: checked=Three controls held simultaneously
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: checked=Energy decreases while moving
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: checked=Dragging a held control rotates the view
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: picture=touch-8-held
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:59","device":"主装置 · 回响","direction":351,"down":false,"energy":19,"fire":false,"hp":100,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","skill":false,"stats":"50 FPS · WEBGL · 907×419","stick":true,"zoom":false,"tag":"single"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: checked=Only the movement pointer remains
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:58","device":"主装置 · 回响","direction":351,"down":false,"energy":18,"fire":false,"hp":100,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","skill":false,"stats":"43 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"cancel"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: checked=Interrupted gesture releases every control
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: checked=No automatic pulses after cancel
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: checked=Switch button responds after cancel
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: checked=Role ability is usable after interruption
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:57","device":"备用 · 微光","direction":351,"down":false,"energy":12,"fire":false,"hp":100,"objective":"推进 A · 南岸机库","pause":true,"phase":"ABC","skill":true,"stats":"48 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"pause"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: checked=Pause panel opens
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: checked=Match clock freezes
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: sample={"clock":"02:55","device":"备用 · 微光","direction":351,"down":false,"energy":12,"fire":false,"hp":100,"objective":"推进 A · 南岸机库","pause":false,"phase":"ABC","skill":true,"stats":"54 FPS · WEBGL · 907×419","stick":false,"zoom":false,"tag":"resume"}
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: checked=Clock resumes with no held controls
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: picture=touch-8-resume
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_RESULT: summary=touch PASS 12
+INSTRUMENTATION_CODE: -1

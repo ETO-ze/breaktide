@@ -1,0 +1,79 @@
+{
+  "complete": true,
+  "layouts": 39,
+  "equipment": 18,
+  "tags": [
+    {
+      "width": 568,
+      "height": 320,
+      "frames": 16,
+      "labels": 33,
+      "names": 29,
+      "collisions": 0
+    },
+    {
+      "width": 780,
+      "height": 360,
+      "frames": 16,
+      "labels": 51,
+      "names": 35,
+      "collisions": 0
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "frames": 16,
+      "labels": 102,
+      "names": 70,
+      "collisions": 0
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "frames": 16,
+      "labels": 102,
+      "names": 64,
+      "collisions": 0
+    }
+  ],
+  "notes": [
+    "Using the portable HTML",
+    "Inspecting gear costs no credits",
+    "Unlock debited once",
+    "Saved preset restored",
+    "No unit tags cover controls at 568x320",
+    "No unit tags cover controls at 780x360",
+    "No unit tags cover controls at 1280x720",
+    "No unit tags cover controls at 844x390",
+    "Unit labels remain visible after resizing",
+    "64 participants counted",
+    "Pause freezes timer",
+    "Reserve uses only unlocked items",
+    "Switch reserve kit by preset",
+    "Pending duty change",
+    "Active operator unchanged",
+    "Canceled reserve returns to current kit",
+    "Rush defender objective",
+    "First cache in inventory",
+    "Progress after restart",
+    "No extra credit for quitting",
+    "Reject a truncated code",
+    "Review before replacing",
+    "Cancel import preserves the balance",
+    "Second profile survived reload",
+    "Touch preference preserved",
+    "Previous progress restored",
+    "Team selection survived reload",
+    "Two local partners",
+    "No exit command without goods",
+    "AI scout follows the map order",
+    "Crew regroups after pickup",
+    "Completed a crew extraction",
+    "Extracted goods persist after reopening",
+    "Visible signal warning when choosing elite surge",
+    "Recovery cache leaves a map signal",
+    "No HTTP requests in offline browser"
+  ],
+  "external": [],
+  "errors": []
+}

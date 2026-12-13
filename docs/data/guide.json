@@ -1,0 +1,82 @@
+{
+  "layouts": [
+    {
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "bad": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "scrollWidth": 1280,
+      "bad": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scrollWidth": 1024,
+      "bad": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scrollWidth": 844,
+      "bad": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "bad": []
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "scrollWidth": 667,
+      "bad": []
+    },
+    {
+      "width": 480,
+      "height": 800,
+      "scrollWidth": 480,
+      "bad": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "bad": []
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "scrollWidth": 360,
+      "bad": []
+    },
+    {
+      "width": 320,
+      "height": 640,
+      "scrollWidth": 320,
+      "bad": []
+    }
+  ],
+  "errors": [],
+  "screens": [
+    "cover-1440",
+    "missions-1440",
+    "roster-1440",
+    "loadout-1440",
+    "goods-1440",
+    "hud-1440",
+    "files-1440",
+    "touch-landscape",
+    "cover-390",
+    "missions-390",
+    "roster-390",
+    "loadout-390",
+    "goods-390",
+    "hud-390",
+    "files-390"
+  ]
+}

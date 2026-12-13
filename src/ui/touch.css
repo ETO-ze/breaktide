@@ -1,0 +1,530 @@
+/* Landscape controls are sized in JS so WebView 83 and newer engines share the same hit boxes. */
+.touch-plane {
+  position: absolute;
+  left: calc(var(--safe-l) + 4px);
+  top: calc(var(--safe-t) + 3px);
+  right: calc(var(--safe-r) + 4px);
+  bottom: calc(var(--safe-b) + 4px);
+  pointer-events: none;
+  touch-action: none;
+  z-index: 6;
+  color: white;
+  --pad-accent: #ceff59;
+}
+.touch-plane .touch-pad,
+#hud.touch .touch-plane .touch-pad {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  bottom: auto;
+  right: auto;
+  padding: 0;
+  min-width: 0;
+  min-height: 0;
+  line-height: 1.07;
+  box-sizing: border-box;
+  transform: translate(-50%, -50%);
+  touch-action: none;
+  pointer-events: auto;
+  border-radius: 50%;
+  color: #f8fdff;
+  border: 1px solid #d6ecfa8f;
+  background: radial-gradient(circle at 50% 30%, #1025376e, #03101cc2);
+  box-shadow:
+    0 1px 4px #0003,
+    inset 0 0 4px #020b1240;
+  transition: none;
+  overflow: visible;
+  -webkit-tap-highlight-color: transparent;
+  outline: none;
+  -webkit-touch-callout: none;
+  text-shadow: 0 1px 3px #000;
+  font-weight: 700;
+}
+.touch-plane .touch-pad:active:not(:disabled) {
+  transform: translate(-50%, -50%);
+}
+.touch-plane .touch-pad * {
+  pointer-events: none;
+}
+.touch-plane .touch-pad > .ico,
+#hud.touch .touch-plane .touch-pad > .ico {
+  width: 55%;
+  height: 55%;
+  filter: drop-shadow(0 1px 2px #04131da6);
+}
+.touch-plane .touch-pad > b {
+  position: absolute;
+  right: -0.2em;
+  bottom: -0.05em;
+  font:
+    bold 1.13em/1.25 var(--num),
+    Hanzi,
+    sans-serif;
+  background: #051928df;
+  color: white;
+  padding: 0 0.28em;
+  border-radius: 3px;
+  min-width: 1.2em;
+  text-align: center;
+}
+.touch-plane .touch-pad > b:empty {
+  display: none;
+}
+#hud.touch .touch-plane .on,
+.touch-plane .touch-pad[data-pad='skill'],
+#hud.touch .touch-plane .touch-pad[data-pad='skill'],
+#hud.touch .touch-plane .ready {
+  border-color: var(--pad-accent);
+  color: var(--pad-accent);
+  background: #10211ec7;
+  box-shadow: inset 0 0 7px #a6f1384f;
+}
+#hud.touch .touch-plane button.touch-pad.held {
+  border-color: #edffd1;
+  background: #c7fb5ad9;
+  color: #112112;
+  opacity: 1 !important;
+}
+#hud.touch .touch-plane button.touch-pad.cooling {
+  color: #acbdc7;
+  background: #0c1925bc;
+  border-color: #677e8c;
+}
+.touch-plane .touch-pad[data-pad='auto'] > .ico {
+  transform: rotate(-90deg);
+}
+.touch-plane .touch-pad[data-pad='pick'] > .ico {
+  transform: translateY(-12%);
+}
+.touch-plane .touch-pad[data-pad='pick'] > b {
+  bottom: 4%;
+  width: 100%;
+  right: 0;
+  font-size: 0.8em;
+  background: none;
+}
+.touch-plane .touch-pad[data-pad='fire']::after,
+.touch-plane .touch-pad[data-pad='leftFire']::after {
+  content: '';
+  position: absolute;
+  inset: 7%;
+  border-radius: 50%;
+  border: 1px solid #c8dbe980;
+}
+.touch-plane .tp-joystick,
+#hud.touch .touch-plane .tp-joystick {
+  background: #05182558;
+  box-shadow: inset 0 0 0 5px #14243066;
+  border: 1px solid #e4f3fc96;
+}
+.touch-plane .tp-joystick > i {
+  display: block;
+  width: 44%;
+  height: 44%;
+  border: 1px solid #f6fbffc5;
+  background: linear-gradient(#ddecf9a6, #abc2d374);
+  border-radius: 50%;
+  box-shadow: 0 1px 13px #08182146;
+}
+.touch-plane .tp-joystick > span,
+#hud.touch .tp-joystick > span {
+  position: absolute;
+  top: 3%;
+  transform: rotate(180deg);
+  width: 20%;
+  height: 20%;
+}
+.touch-plane .tp-joystick > span svg {
+  width: 100%;
+  height: 100%;
+}
+.touch-plane .tp-radar,
+#hud.touch .touch-plane .tp-radar {
+  background: #0b1e2bd4;
+  border-radius: 4%;
+  overflow: hidden;
+  border: 1px solid #829ca7;
+}
+.touch-plane .tp-radar #mini-map {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+#hud .tp-radar > .ico {
+  display: none;
+}
+.touch-plane .tp-radar:after {
+  position: absolute;
+  top: 4%;
+  left: 5%;
+  color: #fff;
+  font: bold 0.54em/1 var(--num);
+  content: 'N';
+}
+.touch-plane .tp-slot,
+#hud.touch .touch-plane .tp-slot {
+  border-radius: 3px;
+  overflow: hidden;
+  flex-direction: column;
+  align-items: flex-start;
+  height: auto;
+  background: linear-gradient(118deg, #091722eb, #0e202edb);
+  padding: 0 0.75em;
+  color: #c9d8e2;
+}
+.touch-plane .tp-slot > span {
+  font-size: 0.95em;
+  white-space: nowrap;
+}
+.touch-plane .tp-slot > strong {
+  font: bold 1.74em/1.06 var(--num);
+  white-space: nowrap;
+}
+.touch-plane .tp-slot small {
+  font:
+    600 0.56em Hanzi,
+    sans-serif;
+}
+.touch-plane .tp-slot > i {
+  height: 6%;
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  background: currentColor;
+}
+#hud.touch .touch-plane button.tp-slot.on {
+  background: linear-gradient(105deg, #283423f5, #071720dd);
+  border-color: #c9ff5c;
+  color: #cbff62;
+}
+#hud.touch .radar-wrap,
+#hud.touch .actions,
+#hud.touch #motion-buttons,
+#hud.touch #power,
+#hud.touch #swap,
+#hud.touch .hud-right #bag,
+#hud.touch .hud-right > .icon-button {
+  display: none;
+}
+#hud.touch .hud-right {
+  position: absolute;
+  top: calc(var(--safe-t) + 15vh);
+  right: calc(var(--safe-r) + 1.8vw);
+  display: block;
+}
+#hud.touch #mission {
+  position: static;
+  font-size: clamp(9px, 1.22vw, 15px);
+  line-height: 1.16;
+  padding: 0.32em 0.55em;
+  gap: 0.5em;
+}
+#hud.touch #mission svg {
+  height: 1.2em;
+  width: 1.2em;
+}
+#hud.touch #crew-control {
+  position: fixed;
+  top: calc(var(--safe-t) + 1.8vh);
+  left: calc(var(--safe-l) + 14.7vw);
+  right: auto;
+  display: grid;
+  grid-template-columns: auto;
+  justify-items: start;
+  padding: 0.4em 0.7em;
+  border-left: 2px solid #63dfff;
+  line-height: 1.4;
+  min-height: 0;
+  height: auto;
+  gap: 0.15em;
+  font-size: clamp(9px, 1.3vw, 15px);
+}
+#hud.touch #feed {
+  top: calc(var(--safe-t) + 24vh);
+  left: calc(var(--safe-l) + 14.65vw);
+  right: auto;
+  align-items: flex-start;
+  font-size: clamp(8px, 1.1vw, 13px);
+  max-width: 22vw;
+}
+#hud.touch #feed > div {
+  overflow: hidden;
+  max-width: 100%;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+#hud.touch #feed > div:nth-child(n + 3) {
+  display: none;
+}
+#hud.touch .health-group {
+  bottom: calc(var(--safe-b) + 1.7vh);
+  left: calc(var(--safe-l) + 1.4vw);
+  width: 18.65vw;
+  max-width: 290px;
+  height: 11.4vh;
+  max-height: 88px;
+  min-width: 0;
+  gap: 0.5em;
+  padding: 0.38em 0.56em;
+  font-size: clamp(8px, 1.2vw, 15px);
+}
+#hud.touch .health-group .avatar {
+  height: 100%;
+  width: 22%;
+  flex-shrink: 0;
+}
+#hud.touch .health-group .life {
+  width: auto;
+  min-width: 0;
+  flex: 1;
+}
+#hud.touch #stance {
+  display: block;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: auto;
+  bottom: calc(var(--safe-b) + 16vh);
+  white-space: nowrap;
+  font-size: clamp(9px, 1.28vw, 16px);
+  line-height: 1.2;
+  padding: 0.2em 0.55em;
+  background: #0b1726b8;
+}
+#hud.touch #tutorial {
+  left: 49%;
+  max-width: 33vw;
+  text-align: center;
+  white-space: normal;
+  line-height: 1.25;
+  bottom: calc(var(--safe-b) + 22vh);
+  font-size: clamp(9px, 1.22vw, 16px);
+  padding: 0.32em 0.55em;
+}
+#hud.touch #pickup,
+#hud.touch #station-use,
+#hud.touch #rescue,
+#hud.touch #evac {
+  z-index: 7;
+  top: 59%;
+  max-width: 36vw;
+  font-size: clamp(9px, 1.27vw, 16px);
+}
+#hud.touch #pickup {
+  width: auto;
+  min-width: 0;
+  padding: 0.3em 0.52em;
+  white-space: nowrap;
+}
+#hud.touch #pickup img {
+  width: 3em;
+  height: 3em;
+}
+#hud.touch #pickup > div {
+  flex: 1;
+  min-width: 0;
+}
+#hud.touch #pickup span {
+  font-size: 0.93em;
+}
+#hud.touch #pickup .pick-action {
+  padding: 0.3em;
+}
+#hud.touch #range-display {
+  top: 54.4%;
+  font-size: 0.92em;
+}
+#hud.touch #message,
+#hud.touch #threat-message {
+  font-size: clamp(9px, 1.22vw, 14px);
+  padding: 0.32em 0.68em;
+}
+#hud.touch #stats-meter {
+  left: calc(var(--safe-l) + 14.6vw);
+  bottom: auto;
+  top: calc(var(--safe-t) + 19vh);
+  font-size: clamp(8px, 1.1vw, 13px);
+}
+#hud.touch #rejoin {
+  z-index: 9;
+  pointer-events: none;
+}
+#hud.touch #rejoin button {
+  pointer-events: auto;
+}
+#hud:not(.touch) #touch-down {
+  display: none;
+}
+#touch-down {
+  display: flex;
+  justify-content: center;
+  margin-top: 0.55em;
+}
+#touch-down button {
+  font-size: 0.93em;
+  padding: 0.65em 0.95em;
+  margin: 0.24em;
+  background: #19313ee8;
+  border: 1px solid #648193;
+}
+#touch-down button:first-child {
+  color: var(--lime);
+}
+#modal.touch-mode .dialog:not(.key-settings) kbd {
+  display: none;
+}
+#modal.touch-mode .wheel-tip,
+#modal.touch-mode .mapbar span,
+#modal.touch-mode .pc-hint {
+  display: none;
+}
+#modal:not(.touch-mode) .touch-hint {
+  display: none;
+}
+#modal.touch-mode .mapbar button {
+  flex: 1;
+}
+#modal.touch-mode .tactical .dialog-body {
+  padding: 0.6em 1em;
+}
+#modal.touch-mode .tactical-info {
+  align-items: start;
+}
+#modal.touch-mode .tactical .map-frame,
+#modal.touch-mode .tactical .mapbar {
+  width: min(100%, 50vh);
+}
+#modal.touch-mode .tactical .tactical-map {
+  position: sticky;
+  top: 0;
+}
+.touch-extra .dialog-body {
+  padding: 1em;
+}
+.touch-extra-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.5em;
+}
+.touch-extra-grid button {
+  display: flex;
+  justify-content: flex-start;
+  line-height: 1.1;
+  font-size: 0.95em;
+  min-height: 3.6em;
+  padding: 0.6em;
+  white-space: normal;
+  text-align: left;
+}
+.touch-extra-grid button svg {
+  margin-right: 0.45em;
+  flex-shrink: 0;
+}
+.touch-extra-grid .is-on {
+  color: var(--lime);
+  border-color: #cefc66;
+}
+.touch-extra .dialog-note {
+  margin: 0.8em 0 0.1em;
+}
+@media (max-height: 480px) {
+  #modal.touch-mode .touch-extra .dialog-body {
+    padding: 0.55em 0.8em;
+  }
+  #modal.touch-mode .touch-extra-grid button {
+    font-size: clamp(10px, 1.45vw, 13px);
+    min-height: 34px;
+    padding: 0.32em 0.55em;
+  }
+  .touch-extra-grid button svg {
+    width: 1.4em;
+    height: 1.4em;
+  }
+  #modal.touch-mode .touch-extra-grid {
+    gap: 5px;
+  }
+  #modal.touch-mode .radial {
+    margin: 0.25em auto;
+    height: 15em;
+  }
+  #modal.touch-mode .radial i {
+    display: none;
+  }
+  #modal.touch-mode .radial button {
+    padding: 0.5em 0.2em;
+    min-height: 6.25em;
+    max-height: 7.1em;
+  }
+}
+@media (max-aspect-ratio: 16/10) {
+  #hud.touch #crew-control {
+    left: calc(var(--safe-l) + 15vw);
+  }
+  #hud.touch #mission {
+    font-size: clamp(9px, 1.35vw, 14px);
+  }
+}
+.wheel-tip-touch {
+  font-size: 0.84em;
+  text-align: center;
+  color: #b5c9d6;
+}
+.touch-mode .mapbar .touch-hint {
+  font-size: 0.8em;
+  white-space: nowrap;
+}
+#modal.touch-mode .tactical .mapbar {
+  display: grid;
+  grid-template-columns: auto 1fr 1fr 1fr;
+  gap: 4px;
+}
+@media (max-height: 400px) {
+  #modal.touch-mode .tactical .dialog-body {
+    padding: 0.55em 1em 1em;
+  }
+  #modal.touch-mode .tactical .tactical-info {
+    gap: 1.25em;
+  }
+  #modal.touch-mode .tactical .mapbar button {
+    min-height: 28px;
+    width: 100%;
+    height: 2.2em;
+  }
+  #modal.touch-mode .tactical .nav-card {
+    padding: 0.5em;
+  }
+  #modal.touch-mode .tactical .nav-targets button {
+    min-height: 32px;
+  }
+  #modal.touch-mode .tactical .tactical-info > div + div {
+    font-size: 0.91em;
+  }
+}
+#hud.touch #evac {
+  width: min(28vw, 280px);
+  max-width: 28vw;
+  padding: 0.6em 0.7em;
+  line-height: 1.2;
+  pointer-events: none;
+}
+#hud.touch #evac span {
+  justify-content: space-between;
+}
+#hud.touch #evac b {
+  margin-left: 0.3em;
+}
+#hud.touch #evac svg {
+  width: 1.45em;
+}
+#hud.touch #pin {
+  font-size: clamp(9px, 1.2vw, 15px);
+}
+@media (max-width: 640px) {
+  #hud.touch #evac svg {
+    display: none;
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "version": "0.4.0",
+  "apk": "Breaktide-0.4.0.apk",
+  "bytes": 4136026,
+  "sha256": "dcaa1dd4009ec8a793d23322f3aa3467b3e392348647d59a344137437b578ef7",
+  "device": "Android Emulator / Android 11 (API 30), WebView 83",
+  "network": "Active default network: none",
+  "viewport": "780x360 @2",
+  "notch": "732x360 @2",
+  "sameSigner": true,
+  "progressRetained": true,
+  "warehouseBefore": 4,
+  "warehouseAfter": 5,
+  "passed": 53,
+  "checks": [
+    {
+      "mode": "profile",
+      "passed": 2,
+      "checks": [
+        "Existing local profile is readable",
+        "Landscape display"
+      ]
+    },
+    {
+      "mode": "layout",
+      "passed": 7,
+      "checks": [
+        "Drag selects the fire button",
+        "Dragging changes both coordinates",
+        "Size slider enlarges the button",
+        "Opacity slider changes the preview",
+        "Saving exits the editor",
+        "Both sliders written to local storage",
+        "Back closes settings after saving"
+      ]
+    },
+    {
+      "mode": "restore",
+      "passed": 8,
+      "checks": [
+        "Layout persisted across process restart",
+        "Saved opacity applied in battle",
+        "Saved position applied in battle",
+        "Android Back pauses gameplay",
+        "Saving the reset exits the editor",
+        "Restored position, size and opacity",
+        "Back returns to pause after in-game reset",
+        "Restored size applied immediately"
+      ]
+    },
+    {
+      "mode": "touch",
+      "passed": 12,
+      "checks": [
+        "Touch HUD enabled",
+        "Three controls held simultaneously",
+        "Energy decreases while moving",
+        "Dragging a held control rotates the view",
+        "Only the movement pointer remains",
+        "Interrupted gesture releases every control",
+        "No automatic pulses after cancel",
+        "Switch button responds after cancel",
+        "Role ability is usable after interruption",
+        "Pause panel opens",
+        "Match clock freezes",
+        "Clock resumes with no held controls"
+      ]
+    },
+    {
+      "mode": "controls",
+      "passed": 18,
+      "checks": [
+        "All default button centres visible and tappable",
+        "quiet toggles on",
+        "quiet toggles off",
+        "crouch toggles on",
+        "crouch toggles off",
+        "prone toggles on",
+        "prone toggles off",
+        "Quick mark creates a navigation target",
+        "Back exits map",
+        "Long press selects high-energy cell",
+        "Extended controls open",
+        "Light toggle responds",
+        "Backpack opens",
+        "Melee slot applied",
+        "Special slot applied",
+        "Left action button consumes energy",
+        "First tactical slot enters cooldown",
+        "Second tactical slot enters cooldown"
+      ]
+    },
+    {
+      "mode": "extract",
+      "passed": 6,
+      "checks": [
+        "Walked to a cache using the joystick",
+        "Item added to backpack",
+        "Map route retained after Android Back",
+        "Reached extraction zone while carrying the item",
+        "Three-person extraction completed",
+        "Recovered item appears in the warehouse"
+      ]
+    }
+  ],
+  "renderErrors": 0
+}

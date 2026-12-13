@@ -1,0 +1,208 @@
+{
+  "viewport": {
+    "width": 1366,
+    "height": 768
+  },
+  "browser": "159.0.8154.58",
+  "rows": [
+    {
+      "scale": 8,
+      "launchMs": 853,
+      "readings": [
+        {
+          "step": 0,
+          "reading": "146 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 1,
+          "reading": "179 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 2,
+          "reading": "175 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 3,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 4,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 5,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 6,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 7,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 8,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": true
+        },
+        {
+          "step": 9,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": true
+        },
+        {
+          "step": 10,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": true
+        },
+        {
+          "step": 11,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": true
+        }
+      ]
+    },
+    {
+      "scale": 16,
+      "launchMs": 64,
+      "readings": [
+        {
+          "step": 0,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 1,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 2,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 3,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 4,
+          "reading": "179 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 5,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 6,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 7,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": true
+        },
+        {
+          "step": 8,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": true
+        },
+        {
+          "step": 9,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": true
+        },
+        {
+          "step": 10,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 11,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": false
+        }
+      ]
+    },
+    {
+      "scale": 32,
+      "launchMs": 68,
+      "readings": [
+        {
+          "step": 0,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 1,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 2,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 3,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 4,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 5,
+          "reading": "179 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 6,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 7,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 8,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 9,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 10,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": false
+        },
+        {
+          "step": 11,
+          "reading": "180 FPS · WEBGL2 · 1366×768",
+          "down": false
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

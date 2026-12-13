@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>逆潮行动 · 交互设计手册</title>
+<link rel="icon" href="@@icon@@">
+<style>@@style@@</style>
+</head>
+<body>
+<header>
+  <div class="frame head">
+    <a href="#cover" class="brand"><img src="@@icon@@" alt=""><span>逆潮行动<small>BREAKTIDE</small></span></a>
+    <nav aria-label="章节">
+      <a href="#missions">模式</a><a href="#roster">干员</a><a href="#loadout">战备</a><a href="#goods">物资</a><a href="#hud">操作</a><a href="#files">存档</a><a href="#design">制作</a>
+    </nav>
+    <span class="tag version">OFFLINE &nbsp; / &nbsp; 0.2.0</span>
+  </div>
+</header>
+<main>
+<section id="cover" class="cover">
+  <div class="frame">
+    <div class="kicker"><i></i> FIELD MANUAL &nbsp; / &nbsp; 交互设计手册</div>
+    <h1>逆潮行动</h1>
+    <div class="subtitle">B R E A K T I D E</div>
+    <p>风暴过后，雾港的第一道绿色信标亮了。<br>带回失联船队的记录，或加入临海枢纽的争夺。</p>
+    <div class="cover-actions"><a class="primary" href="#missions">选择第一局 <b>››</b></a><a class="subtle" href="#hud">查看操作 <b>↓</b></a></div>
+    <div class="hero-meta"><span>单人离线</span><span>网页 ＋ Android</span><span>最多 63 名 AI</span></div>
+    <div class="label"><small>01 &nbsp; / &nbsp; RECON</small><b>潜锋 <em>VANGUARD</em></b></div>
+  </div>
+</section>
+
+<section class="block frame" id="missions">
+  <div class="section-head"><div><div class="kicker">01 &nbsp; / &nbsp; OPERATIONS</div><h2>选择行动</h2></div><p>从大厅右侧切换模式，点击地图调整难度和阵营。<br>第一次出发，建议用潜锋参加常规搜集撤离。</p></div>
+  <div class="tabs modes" id="mode-tabs" aria-label="行动模式"></div>
+  <div class="mode-grid panel">
+    <div class="mode-shot" id="mode-shot"></div>
+    <div id="mode-desc" aria-live="polite"></div>
+  </div>
+  <div class="gallery" id="mode-shots"></div>
+  <div class="section-head mid-head"><div><div class="kicker">AI CREW</div><h3>带上两名 AI 队友</h3></div><p>在「搜集撤离 → 雾港船坞 → 行动编组」切到三人小队。<br>点右上角小队状态，或按 M 在地图中选择一项指令。</p></div>
+  <div class="steps">
+    <article><small>01 &nbsp; / &nbsp; FOLLOW</small><h3>随行与支援</h3><p>支援和工程队员会跟随你。有人倒地时靠近点救援或按 E。每人本局只能被救起一次，最长等待 12 秒。若全员倒地，行动结束。</p></article>
+    <article><small>02 &nbsp; / &nbsp; SEARCH</small><h3>找货箱</h3><p>一人走在前面，引向附近的物资，另一人留在身边。亲自回收后，小队自动恢复随行。队友不会替你取走物资。</p></article>
+    <article><small>03 &nbsp; / &nbsp; GUIDE</small><h3>引导撤离</h3><p>携带至少一件货物后可让向导走在前面。你在绿色圈里存活 4 秒即可结算，倒地会中断计时。结算页可查看存活人数和小队救援次数。</p></article>
+  </div>
+  <div class="gallery" id="squad-shots"></div>
+</section>
+<section class="block alt" id="roster">
+  <div class="frame">
+    <div class="section-head"><div><div class="kicker">02 &nbsp; / &nbsp; OPERATORS</div><h2>干员档案</h2></div><p>四种职业，每人一项主动能力和一项特长。<br>选择下方头像，战备试配的面板也会随之变化。</p></div>
+    <div class="profiles" id="profiles" aria-label="选择干员"></div>
+    <div class="identity panel" id="identity"><article id="bio" aria-live="polite"></article></div>
+    <div class="row-note">大厅「干员」可切换全部八人。进入 3D 检视可拖动旋转、缩放并预览行走。<button data-image="hero" data-label="游戏内的 3D 干员检视">查看实机模型 ↗</button></div>
+  </div>
+</section>
+<section class="block frame" id="loadout">
+  <div class="section-head"><div><div class="kicker">03 &nbsp; / &nbsp; LOADOUT</div><h2>战备试配</h2></div><p>试试不同的装备组合。这里与游戏共用属性公式。<br>所有改动只留在手册内，不影响游戏存档。</p></div>
+  <div id="loadout-top" class="tools"><div class="tabs" id="kits" aria-label="搭配示例"></div><button class="line-btn" data-image="device" data-label="游戏内的 3D 装备检视">查看 3D 检视截图 ↗</button></div>
+  <div class="builder">
+    <div id="slots" aria-label="战备槽位"></div>
+    <div class="panel chooser"><div class="preview" id="item"></div><div id="choices" aria-label="试装物品"></div></div>
+    <div class="panel attribute" id="attr" aria-live="polite"></div>
+  </div>
+  <div class="row-note">游戏开局有 6,000 信用点，基础套装免费。解锁后永久保留，可在「战备方案」保存三套搭配。<button data-image="armory" data-label="游戏内战备页">查看战备界面 ↗</button></div>
+</section>
+
+<section class="block alt" id="goods">
+  <div class="frame">
+    <div class="section-head"><div><div class="kicker">04 &nbsp; / &nbsp; RECOVERY</div><h2>背包装什么</h2></div><p>点一件货物放进背包，再点已装入的货物就能移出。<br>模拟器按上方背包计算格数，切换高压可查看估值变化。</p></div>
+    <div class="cargo-grid">
+      <div><div class="tabs" id="risk" aria-label="行动强度"></div><div id="stock"></div></div>
+      <div class="panel bag"><div id="bag" aria-live="polite"></div><div id="bag-note" role="status"></div><div class="bag-foot"><button class="line-btn" data-clear>清空演练</button><a href="#loadout" id="change-bag">更换背包 ↑</a></div></div>
+    </div>
+    <div class="gallery" id="supply-shots"></div>
+    <div class="section-head mid-head"><div><div class="kicker">CACHE SIGNAL</div><h3>高压精英场的开箱信号</h3></div><p>你或竞争者首次打开货箱后，原箱位置会亮起橙圈 8 秒。<br>附近的竞争者会赶来查看。橙圈一直留在原处，不能追踪移动中的队员。</p></div>
+    <div class="gallery" id="signal-shots"></div>
+  </div>
+</section>
+
+<section class="block frame" id="hud">
+  <div class="section-head"><div><div class="kicker">05 &nbsp; / &nbsp; FIELD CONTROLS</div><h2>读懂局内界面</h2></div><p>点击画面中的数字查看对应区域。<br>触控示例取自 Android 模拟器，键鼠示例来自离线网页。</p></div>
+  <div id="device-tabs" class="tabs" aria-label="控制布局"></div>
+  <div class="hud-grid panel"><div id="hud-shot"></div><div id="annotations"></div></div>
+  <div class="key-grid" id="keys"></div>
+  <p class="tip">鼠标无法锁定时可以拖动场景，或用方向键转向。手机建议横屏，卡顿时在设置切到「流畅」。打开暂停、战术地图、背包或计分板时，本地对局会一起暂停。</p>
+  <div class="gallery" id="help-shots"></div>
+  <div class="section-head mid-head"><div><div class="kicker">REDEPLOY</div><h3>换人和换装</h3></div><p>阵地模式中按 G，或在暂停菜单、倒地画面点「重新整备」。<br>选好干员和已解锁装备，再点「确认下次部署」。</p></div>
+  <div class="gallery" id="deploy-shots"></div>
+  <p class="tip">完整重新部署时才会应用新配置，技能保留剩余冷却。队友救起你时，当前配置与下次选择均保留。选「当前配置」再确认即可撤销。局内整备不会改变大厅的干员和战备。</p>
+</section>
+
+<section class="block alt" id="files">
+  <div class="frame">
+    <div class="section-head"><div><div class="kicker">06 &nbsp; / &nbsp; OFFLINE SAVE</div><h2>换设备，带上进度</h2></div><p>浏览器、本地 HTML 和 Android 的进度独立保存。<br>卸载、清理浏览器数据或移动文件前，先留一份存档码。</p></div>
+    <div class="steps">
+      <article><small>01 &nbsp; / &nbsp; EXPORT</small><h3>旧设备导出</h3><p>回大厅打开「设置 → 离线存档」，复制完整存档码并自行保存。长按或全选文字也能复制。</p></article>
+      <article><small>02 &nbsp; / &nbsp; REVIEW</small><h3>新设备核对</h3><p>在相同页面粘贴，点击「核对并导入」，确认新旧信用点、干员、仓库和战绩，再点「确认替换」。</p></article>
+      <article><small>03 &nbsp; / &nbsp; RESTORE</small><h3>保留退路</h3><p>只导入自己的存档。误操作时可用「还原上次进度」恢复上一份。画质、触控和声音继续沿用本机设置。</p></article>
+    </div>
+    <div class="gallery" id="save-shots"></div>
+  </div>
+</section>
+<section class="block frame" id="design">
+  <div class="section-head"><div><div class="kicker">07 &nbsp; / &nbsp; ART &amp; SYSTEMS</div><h2>从原画到对局</h2></div><p>暴雨后的工业港区是两张地图的共同视觉线索。<br>冷色钢材衬托橙色吊机，让玩家抬头就能找到方向。</p></div>
+  <div class="swatches"><div>钢板底色</div><div>行动与撤离</div><div>己方队员</div><div>货物与目标</div><div>警示与对手</div></div>
+  <div class="pipeline">
+    <div><h3>美术素材</h3><p>14 份原创生成图保存原稿和提示词，经裁切、压缩得到 48 张 WebP，用于干员、货物、战备和环境。图标、品牌、界面文字独立维护。</p><code>art-source　→　public/art</code></div>
+    <div><h3>实时场景</h3><p>大厅使用干员立绘，实际对局使用轻量 3D 角色、步态和港区几何。雷达、碰撞和人机寻路引用同一份地图。低配设备可切换简化画面。</p><code>src/game　→　src/render</code></div>
+    <div><h3>两端交互</h3><p>键鼠与多指触控驱动相同的玩法，局内界面按屏幕切换。网页单文件内嵌素材，Android 将游戏资源一并打包，断网也能完成对局。</p><code>src/ui　→　dist　→　android</code></div>
+  </div>
+  <div class="gallery" id="design-shots"></div>
+</section>
+</main>
+<footer><div class="frame foot"><div><b>逆潮行动 &nbsp; / &nbsp; BREAKTIDE</b><small>0.2.0 &nbsp; · &nbsp; 单人离线原型 &nbsp; · &nbsp; 无真人联网</small></div><a href="#cover">返回封面 ↑</a></div></footer>
+<div id="viewer" hidden role="dialog" aria-modal="true" aria-labelledby="full-label"><div><div class="tools"><b id="full-label"></b><button class="line-btn" id="close-image">关闭　×</button></div><img id="full" alt=""></div></div>
+<script>window.art=@@images@@</script>
+<script>@@script@@</script>
+<!--
+@@notice@@
+-->
+</body>
+</html>

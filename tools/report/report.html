@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml;base64,@@icon@@">
+<title>逆潮行动 · 离线实测报告</title>
+<style>@@css@@</style></head>
+<body>
+<header id="top"><div class="wrap"><b><i></i>逆潮行动 <small>BREAKTIDE</small></b><nav><a href="#play">实测画面</a><a href="#bots">模拟对局</a><a href="#rate">帧率记录</a><a href="#scope">测试范围</a></nav></div></header>
+<main>
+<div class="banner" id="hero"><div class="wrap">
+<div class="overline">FIELD TESTS　 /　 0.2.0</div>
+<h1>离线实测报告</h1><p>一名本地玩家，两张地图，三种行动。<br>选一项规则，看看人机表现和双端操作记录。</p>
+<div id="numbers" class="metrics"></div>
+</div></div>
+<section class="wrap" id="play">
+<div class="heading"><div><div class="overline">01　 /　 ON DEVICE</div><h2>实际操作</h2></div><p>画面来自本地运行的游戏。点击可以放大。<br>Android 使用断开网络的模拟器，网页使用桌面 Chrome。</p></div>
+<div class="tabs" id="shots" role="group" aria-label="切换实测画面"></div>
+<div id="gallery" class="gallery"></div>
+<p class="note" id="caption" aria-live="polite"></p>
+</section>
+<div class="band"><section class="wrap" id="bots">
+<div class="heading"><div><div class="overline">02　 /　 MATCH LOGS</div><h2>自动模拟的对局</h2></div><p>本区使用 60 Hz 固定步长、不渲染画面的程序模拟。<br>脚本熟悉地图，成功率不能用来预测真人胜率。</p></div>
+<div id="rules" class="tabs" role="group" aria-label="行动模式"></div>
+<div class="report">
+  <div class="selectors">
+    <label id="scale">对战规模<select id="size"><option value="all">全部规模</option><option value="8">8v8</option><option value="16">16v16</option><option value="32" selected>32v32</option></select></label>
+    <label id="side">玩家阵营<select id="team"></select></label>
+    <label id="level" hidden>行动强度<select id="risk"><option value="normal">常规</option><option value="surge" selected>高压</option></select></label>
+    <label>人机难度<select id="difficulty"><option value="all">全部难度</option><option value="rookie">新兵</option><option value="regular">标准</option><option value="expert" selected>精英</option></select></label>
+  </div>
+  <div id="results" aria-live="polite"></div>
+  <p class="note" id="explanation"></p>
+</div>
+<div class="proofs" id="counts"></div>
+</section></div>
+<section class="wrap" id="rate">
+<div class="heading"><div><div class="overline">03　 /　 FRAME RATE</div><h2>分区攻防的帧率</h2></div><p>自动画质，标准人机，进攻方。记录短时屏幕读数。<br>硬件、WebView、场面和本机负载都会影响结果。</p></div>
+<div id="sizes" class="tabs" role="group" aria-label="对战规模"></div>
+<div class="perf"><div class="plot"><div id="readouts"></div><div id="chart" aria-label="安卓模拟器每次帧率抽样"></div><p id="run" class="note"></p></div>
+<div class="sample" id="sample"></div></div>
+<details open><summary>为什么同一模式会出现不同帧率</summary><div id="difference"></div></details>
+</section>
+<div class="band"><section class="wrap" id="scope">
+<div class="heading"><div><div class="overline">04　 /　 COVERAGE</div><h2>怎样理解这些数据</h2></div></div>
+<div class="scope" id="notes"></div>
+<p class="note">这份报告涵盖 0.2.0 离线版开发期间的实测和交付版复测。没有测试真人联网、跨设备同步、实体手机发热或长时间续航。源码包内的 docs/data 保留了抽样记录与逐局数据。</p>
+</section></div>
+</main>
+<footer class="wrap"><b>BREAKTIDE　 /　 TEST LOG</b><a href="#top">回到顶部 ↑</a></footer>
+<div id="viewer" role="dialog" aria-modal="true" aria-label="查看截图" hidden><div><div class="caption"><span id="title"></span><button id="dismiss">关闭　×</button></div><img id="large" alt=""></div></div>
+<script>const data=@@data@@,art=@@images@@</script>
+<script>@@js@@</script>
+</body></html>

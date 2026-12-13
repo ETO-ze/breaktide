@@ -1,0 +1,64 @@
+
+> breaktide@0.2.0 verify
+> npm run typecheck && npm test && npm run build
+
+
+> breaktide@0.2.0 typecheck
+> tsc --noEmit
+
+
+> breaktide@0.2.0 test
+> node tools/test.mjs
+
+OK 1 all spawns, obstacles and cases, continuous walking routes on 0.5m grid
+OK 2 walking from the south quay, pickup, reach north, hold, success, settle once
+OK 3 empty exit blocked, hold resets on leaving, re-entry works
+OK 4 drop restores the right case and never duplicates an item
+OK 5 surge value, both contracts, income and bulk sale
+OK 6 loss, time limit, abandon, owned equipment and previous warehouse intact
+OK 7 equipment is permanent and checks credit before charging
+OK 8 invalid save, non-numeric preference, wrong slot, normal save roundtrip
+OK 9 operator abilities and cooldowns
+OK 10 3D aiming, pulsing, depletion and recharging
+10 checks passed
+OK 1 legacy saves get free secondary, helmet and vest while keeping gear and storage
+OK 2 18 gear options, each changes match stats, plus credit and slot validation
+OK 3 switching cancels charging without duplicating energy, both cells recharge
+OK 4 8 operators with distinct abilities, passives, durations and cooldowns
+OK 5 32 spawn slots per side reach each active objective in every sector
+OK 6 no friendly hits or targeting through walls, shield, elimination and redeploy
+OK 7 conquest is physical, contested progress freezes, ownership flips via neutral
+OK 8 order changes squad route, expires and never commandeers the other side
+OK 9 rush locks future sectors, moves spawn, awards reinforcements, and both teams can win
+OK 10 score limit, tie, separate settlement, no goods or duplicated match rewards
+OK 11 AI collect, engage one another and extract, no sharing cargo or phantom bonus
+OK 12 posture changes sight, one jump lands on barriers, stepping off obeys gravity, no tall-wall traversal
+OK 13 rivals pause to search, can be tracked by patrols and return fire
+OK 14 medic physically reaches a fallen player, 55 health, limited protection, no repeat until redeploy
+OK 15 rescue interaction respects distance, sight, disruption, and one helper per patient
+OK 16 shelter candidates are walkable, nearby, and out of sight
+OK 17 defeated rivals leave one recoverable pack, with no duplicated goods or credit
+OK 18 loot rotation respects starter caches, repeatability, and the total cargo pool
+OK 19 both surge exits require physical movement and a full hold, with no wall clipping
+OK 20 offline transfers preserve purchases, loadouts, storage and recent battles, omitting device options
+OK 21 holding a rescue does not trigger an avoidance turn or inherit a stall
+OK 22 new deployment starts a new travel sample without triggering a false obstruction
+OK 23 groups at the central barriers can separate and never start a route inside a wall
+OK 24 a queued operator and unlocked kit apply only on full redeployment and remain local to the match
+OK 25 an AI rescue retains the current life and the pending plan, which can be replaced or canceled
+OK 26 companions are opt-in, do not collect from the player, and do not target each other
+OK 27 evacuation halts on incapacitation, helpers restore one life, no repeated respawns
+OK 28 a member can be rescued by the player, but has no infinite reserve or duplicate cargo
+OK 29 squad cannot leave after all are down, miss the deadline, or wait longer than twelve seconds
+OK 30 slow travel is distinct from a blocked path during a timed ability
+OK 31 deadline rounding does not invent an extra second in the results
+OK 32 only elite surge publishes a cache ping and only on the first opening
+OK 33 rivals also publish a fixed cache position and cannot investigate their own signal
+OK 34 adaptive render scale recovers after sustained headroom, ignoring pauses and short spikes
+OK 35 short reverse searches can extend, be recycled, and reach a distant spawn again
+35 additional checks passed
+
+> breaktide@0.2.0 build
+> node tools/build.mjs
+
+Web bundle 701 KiB JS, 5453 KiB portable HTML

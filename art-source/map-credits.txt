@@ -1,0 +1,18 @@
+Breaktide environment materials
+Poly Haven assets are public domain (CC0 1.0).
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Wood Planks by Amal Kumar
+https://polyhaven.com/a/wood_planks
+Clean Asphalt by Dimitrios Savva
+https://polyhaven.com/a/clean_asphalt
+Concrete by Rob Tuytel
+https://polyhaven.com/a/concrete
+Worn Corrugated Iron by Dimitrios Savva (photography) and Jenelle van Heerden (processing)
+https://polyhaven.com/a/worn_corrugated_iron
+Metal Plate by Rob Tuytel
+https://polyhaven.com/a/metal_plate
+
+1K diffuse originals resized for the game and converted to WebP.
+Metal Plate is also brightened and desaturated. See tools/site-art.mjs.

@@ -1,0 +1,272 @@
+/* Android WebView 83 has neither flex gap nor CSS aspect-ratio. */
+@supports not (aspect-ratio: 1/1) {
+  .price .coin {
+    margin-right: 0.38em;
+  }
+  .brand .logo {
+    margin-right: 6px;
+  }
+  .topbar .brand {
+    margin-right: 2vw;
+  }
+  .utilities {
+    margin-left: 1.85vw;
+  }
+  .divider {
+    margin: 0 1vw;
+  }
+  .slashes {
+    margin-right: 0.81em;
+  }
+  .slashes i + i {
+    margin-left: 3px;
+  }
+  .nameplate span {
+    margin-right: 0.21em;
+  }
+  .skill-symbol {
+    height: clamp(44px, 3.55vw, 70px);
+    margin-right: 0.78em;
+  }
+  .portrait {
+    height: clamp(78px, 6.37vw, 133px);
+  }
+  .portrait + .portrait,
+  .gear-tile + .gear-tile {
+    margin-left: 9px;
+  }
+  .portrait span {
+    height: 26%;
+  }
+  .section-link svg:first-child,
+  .map-title svg,
+  .map-meta svg,
+  .dialog-note svg,
+  .report-checks svg,
+  .legend svg {
+    margin-right: 0.48em;
+  }
+  .section-link svg:last-child {
+    margin-left: 0.7em;
+  }
+  .gear-tile {
+    height: clamp(68px, 5.62vw, 117px);
+  }
+  .contract-row {
+    margin-top: 0.73em;
+  }
+  .contract-row i {
+    margin-right: 0.72em;
+  }
+  .contract-preview {
+    margin-bottom: 4.5vh;
+  }
+  .start .arrows {
+    margin-left: 0.62em;
+  }
+  .titleline h2 {
+    margin-right: 0.48em;
+  }
+  .screen > .titleline {
+    margin-bottom: 3vh;
+  }
+  .slot-list button + button,
+  .inspect > * + *,
+  .intel > * + * {
+    margin-top: 1.2vh;
+  }
+  .choice + .choice,
+  .buttons button + button,
+  .primary svg + *,
+  .secondary svg + * {
+    margin-left: 0.75em;
+  }
+  .primary > svg,
+  .secondary > svg,
+  .danger-btn > svg,
+  .back-button > svg,
+  .guide-link > svg,
+  .commission > div > svg,
+  .slot-button .item-pic {
+    margin-right: 0.61em;
+  }
+  .stat-list > div + div {
+    margin-top: 0.78em;
+  }
+  .display-case {
+    margin: 0 2vw;
+  }
+  .stock-left {
+    margin-right: 2vw;
+  }
+  .stock-summary {
+    margin-bottom: 1em;
+  }
+  .stock-item .item-pic,
+  .stock-item > span {
+    margin-bottom: 4px;
+  }
+  .cargo-list .item-pic {
+    height: 48px;
+    margin-right: 0.61em;
+  }
+  .cargo-list small,
+  .cargo-list .drop-btn {
+    margin-left: 0.67em;
+  }
+  .log {
+    margin-top: 2vh;
+  }
+  .log-row .face {
+    margin-right: 0.6em;
+  }
+  .totals b {
+    margin-top: 0.45em;
+  }
+  .result-loot .stock-item,
+  .report-checks span {
+    margin-right: 0.8em;
+  }
+  .report-content > * + * {
+    margin-top: 1.4vh;
+  }
+  .key-grid {
+    grid-gap: 0 1.5em;
+  }
+  .pause-buttons,
+  .steps,
+  .mode-list,
+  .tactical-info,
+  .legend,
+  .deployment,
+  .stock-grid,
+  .hud-right {
+    grid-gap: 0.65em;
+  }
+  .avatar,
+  .life strong svg,
+  .hp-row svg,
+  .locale > *:not(:last-child),
+  #bag svg,
+  #clock svg,
+  .waypoint svg,
+  #objective svg {
+    margin-right: 0.45em;
+  }
+  .hp-row b,
+  #worth,
+  #charge > span,
+  #charge > svg,
+  #evac b,
+  #pickup > div,
+  .pick-action {
+    margin-left: 0.58em;
+  }
+  #mini-button {
+    height: auto;
+  }
+  #mini-map {
+    height: auto;
+  }
+  #move-stick {
+    height: clamp(90px, min(17vw, 28vh), 172px);
+  }
+  #move-stick i {
+    height: 42%;
+  }
+  #fire {
+    height: clamp(72px, min(13vw, 22vh), 130px);
+  }
+  #focus {
+    height: clamp(45px, min(8vw, 13vh), 80px);
+  }
+  .actions button + button {
+    margin-left: 1.1em;
+  }
+  #pickup .item-pic {
+    height: 45px;
+  }
+  .life,
+  .legend {
+    grid-gap: 0.27em;
+  }
+  #charge kbd,
+  #bag kbd,
+  .guide-link kbd,
+  .report-checks span + span {
+    margin-left: 0.68em;
+  }
+  #evac strong {
+    margin-left: 0.5em;
+  }
+  @media (orientation: landscape) and (max-height: 650px), (orientation: landscape) and (max-width: 980px) {
+    .skill-symbol {
+      height: clamp(32px, 8.2vh, 42px);
+    }
+    .portrait {
+      height: clamp(49px, 13.7vh, 76px);
+    }
+    .gear-tile {
+      height: clamp(47px, 12.8vh, 72px);
+    }
+    .contract-preview {
+      margin-bottom: 3.3vh;
+    }
+    .contract-row {
+      margin-top: 0.52em;
+    }
+    .portrait + .portrait,
+    .gear-tile + .gear-tile {
+      margin-left: 7px;
+    }
+    .screen > .titleline {
+      margin-bottom: 2.3vh;
+    }
+    .stat-list > div + div {
+      margin-top: 1vh;
+    }
+    .report-content > * + * {
+      margin-top: 0.8vh;
+    }
+    .slot-list button + button,
+    .inspect > * + *,
+    .intel > * + * {
+      margin-top: 0.86vh;
+    }
+  }
+  @media (orientation: portrait) {
+    .skill-symbol {
+      height: 32px;
+    }
+    .portrait {
+      height: clamp(46px, 6.65vh, 68px);
+    }
+    .lobby .portrait + .portrait {
+      margin-left: 0;
+      margin-top: 8px;
+    }
+    .gear-tile {
+      height: 48px;
+    }
+    .contract-preview {
+      margin: 0;
+    }
+    #move-stick {
+      height: 26vw;
+    }
+    #fire {
+      height: 21vw;
+    }
+    .topbar .brand,
+    .stock-left {
+      margin: 0;
+    }
+    .slot-list button + button,
+    .choice + .choice {
+      margin: 0 0 0 0.4em;
+    }
+    .display-case {
+      margin: 1.1em 0;
+    }
+  }
+}

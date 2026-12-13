@@ -1,0 +1,53 @@
+{
+  "name": "breaktide",
+  "version": "0.4.0",
+  "pcVersion": "0.4.0",
+  "private": true,
+  "type": "module",
+  "description": "逆潮行动 · 第一人称离线搜集撤离与阵地对战",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "art": "node tools/art.mjs",
+    "build": "node tools/build.mjs",
+    "start": "node tools/server.mjs",
+    "test": "node tools/test.mjs",
+    "test:patrol": "node tools/test.mjs patrol",
+    "test:crew": "node tools/test.mjs crew",
+    "guide": "node tools/guide.mjs",
+    "report": "node tools/report.mjs",
+    "test:report": "node tools/check-report.mjs",
+    "test:guide": "node tools/check-guide.mjs",
+    "capture": "node tools/capture.mjs",
+    "movie": "node tools/movie.mjs",
+    "test:balance": "node tools/test.mjs balance",
+    "test:mobile": "node tools/check-mobile.mjs",
+    "test:pc": "node tools/check-pc.mjs",
+    "package:pc": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/package.ps1 -PC",
+    "test:guide:pc": "node tools/check-guide-pc.mjs",
+    "guide:pc": "node tools/guide-pc.mjs",
+    "test:browser": "node tools/check-browser.mjs",
+    "test:android": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/test-android.ps1",
+    "test:fps": "node tools/check-fps.mjs",
+    "format": "prettier --write \"src/**/*.{ts,css}\" \"tests/**/*.{ts,js}\" \"tools/*.mjs\"",
+    "android": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/build-android.ps1",
+    "package": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/package.ps1",
+    "verify": "npm run typecheck && npm test && npm run build"
+  },
+  "dependencies": {
+    "@fontsource-variable/noto-sans-sc": "^5.2.5",
+    "@fontsource/rajdhani": "^5.2.5",
+    "lucide": "0.525.0",
+    "three": "0.162.0"
+  },
+  "devDependencies": {
+    "@playwright/cli": "0.1.26",
+    "@types/node": "22.15.30",
+    "@types/three": "0.162.0",
+    "esbuild": "0.25.8",
+    "playwright": "1.66.0-alpha-2026-12-10",
+    "prettier": "3.5.3",
+    "sharp": "0.34.3",
+    "subset-font": "^2.4.0",
+    "typescript": "5.8.3"
+  }
+}

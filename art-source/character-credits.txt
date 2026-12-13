@@ -1,0 +1,11 @@
+Operator clothing texture
+Book Pattern — Rob Tuytel / Poly Haven, CC0 1.0 Universal
+https://polyhaven.com/a/book_pattern
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+Source image (OpenGL tangent-space normal, 1K)
+https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/book_pattern/book_pattern_nor_gl_1k.jpg
+Original MD5 4a7ebf8047690aa26fbd3f451a82fd81
+Resampled to 512 × 512 and encoded as WebP in public/art/operator-weave.webp.
+SHA-256 76f36d8fe0dc326fd32bf0eb11bd32fdd49091ee914b0935e71baf29d9aed0b4
+All character geometry, joint motion, insignia and visor artwork in this version are generated locally by Breaktide.

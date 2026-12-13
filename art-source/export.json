@@ -1,0 +1,242 @@
+{
+  "vanguard": {
+    "width": 1672,
+    "height": 941,
+    "size": 224448
+  },
+  "face-vanguard": {
+    "width": 224,
+    "height": 246,
+    "size": 16268
+  },
+  "pilot": {
+    "width": 1672,
+    "height": 941,
+    "size": 228900
+  },
+  "face-pilot": {
+    "width": 224,
+    "height": 245,
+    "size": 18186
+  },
+  "warden": {
+    "width": 1672,
+    "height": 941,
+    "size": 255392
+  },
+  "face-warden": {
+    "width": 224,
+    "height": 245,
+    "size": 19208
+  },
+  "drift": {
+    "width": 1672,
+    "height": 941,
+    "size": 219594
+  },
+  "face-drift": {
+    "width": 224,
+    "height": 245,
+    "size": 16064
+  },
+  "kite": {
+    "width": 1672,
+    "height": 941,
+    "size": 230052
+  },
+  "face-kite": {
+    "width": 224,
+    "height": 244,
+    "size": 17080
+  },
+  "ember": {
+    "width": 1672,
+    "height": 941,
+    "size": 216852
+  },
+  "face-ember": {
+    "width": 224,
+    "height": 243,
+    "size": 16056
+  },
+  "mender": {
+    "width": 1672,
+    "height": 941,
+    "size": 228068
+  },
+  "face-mender": {
+    "width": 224,
+    "height": 246,
+    "size": 16806
+  },
+  "bolt": {
+    "width": 1672,
+    "height": 941,
+    "size": 298606
+  },
+  "face-bolt": {
+    "width": 224,
+    "height": 245,
+    "size": 21386
+  },
+  "item-9": {
+    "width": 320,
+    "height": 320,
+    "size": 13632
+  },
+  "item-10": {
+    "width": 320,
+    "height": 320,
+    "size": 16668
+  },
+  "item-11": {
+    "width": 320,
+    "height": 320,
+    "size": 9970
+  },
+  "item-12": {
+    "width": 320,
+    "height": 320,
+    "size": 9884
+  },
+  "item-13": {
+    "width": 320,
+    "height": 320,
+    "size": 13418
+  },
+  "item-14": {
+    "width": 320,
+    "height": 320,
+    "size": 13366
+  },
+  "item-15": {
+    "width": 320,
+    "height": 320,
+    "size": 20264
+  },
+  "item-16": {
+    "width": 320,
+    "height": 320,
+    "size": 17242
+  },
+  "item-17": {
+    "width": 320,
+    "height": 320,
+    "size": 15094
+  },
+  "item-18": {
+    "width": 320,
+    "height": 320,
+    "size": 12046
+  },
+  "item-19": {
+    "width": 320,
+    "height": 320,
+    "size": 17548
+  },
+  "item-20": {
+    "width": 320,
+    "height": 320,
+    "size": 19170
+  },
+  "item-21": {
+    "width": 320,
+    "height": 320,
+    "size": 17306
+  },
+  "item-22": {
+    "width": 320,
+    "height": 320,
+    "size": 13978
+  },
+  "item-23": {
+    "width": 320,
+    "height": 320,
+    "size": 14066
+  },
+  "item-24": {
+    "width": 320,
+    "height": 320,
+    "size": 18346
+  },
+  "front": {
+    "width": 1152,
+    "height": 648,
+    "size": 238492
+  },
+  "port": {
+    "width": 1152,
+    "height": 648,
+    "size": 241014
+  },
+  "sky": {
+    "width": 2048,
+    "height": 683,
+    "size": 124838
+  },
+  "item-0": {
+    "width": 336,
+    "height": 336,
+    "size": 12802
+  },
+  "item-1": {
+    "width": 336,
+    "height": 336,
+    "size": 19012
+  },
+  "item-2": {
+    "width": 336,
+    "height": 336,
+    "size": 15910
+  },
+  "item-3": {
+    "width": 336,
+    "height": 336,
+    "size": 16864
+  },
+  "item-4": {
+    "width": 336,
+    "height": 336,
+    "size": 21776
+  },
+  "item-5": {
+    "width": 336,
+    "height": 336,
+    "size": 23178
+  },
+  "item-6": {
+    "width": 336,
+    "height": 336,
+    "size": 11734
+  },
+  "item-7": {
+    "width": 336,
+    "height": 336,
+    "size": 18462
+  },
+  "item-8": {
+    "width": 336,
+    "height": 336,
+    "size": 17544
+  },
+  "deck": {
+    "width": 512,
+    "height": 512,
+    "size": 90578
+  },
+  "wall": {
+    "width": 512,
+    "height": 512,
+    "size": 65092
+  },
+  "red": {
+    "width": 512,
+    "height": 512,
+    "size": 43716
+  },
+  "blue": {
+    "width": 512,
+    "height": 512,
+    "size": 40448
+  }
+}

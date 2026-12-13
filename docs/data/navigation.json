@@ -1,0 +1,16 @@
+[
+  {
+    "map": "port",
+    "queries": 8320,
+    "same": true,
+    "msA": 87,
+    "msB": 56
+  },
+  {
+    "map": "front",
+    "queries": 8320,
+    "same": true,
+    "msA": 146,
+    "msB": 94
+  }
+]
